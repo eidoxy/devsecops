@@ -98,5 +98,3 @@ Laporan praktikum yang telah dikerjakan tersimpan di folder [`laporan/`](laporan
 | 4 | Web Service Container: Apache, Nginx, Reverse Proxy, dan TLS | [laporan/bab-04.md](laporan/bab-04.md) |
 | 5 | Database Service di Docker: PostgreSQL | [laporan/bab-05.md](laporan/bab-05.md) |
 | 6 | Centralized Logging dengan Fluent Bit dan PostgreSQL | [laporan/bab-06.md](laporan/bab-06.md) |
-| 7 | Monitoring Resource dengan Prometheus, cAdvisor, Node Exporter, dan Grafana | [laporan/bab-07.md](laporan/bab-07.md) |
-| PMB | Studi Kasus PMB: Centralized Logging pada Portal Penerimaan Mahasiswa Baru | [laporan/bab-pmb.md](laporan/bab-pmb.md) |
