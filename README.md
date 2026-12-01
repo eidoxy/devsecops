@@ -3,6 +3,22 @@
 Program Studi D4 Teknik Informatika — Politeknik Elektronika Negeri Surabaya (PENS).
 Materi praktikum bersumber dari buku ajar **"Buku Tutorial DevSecOps Praktis Berbasis Docker" (Bab 1–17)**, dipecah menjadi satu berkas Markdown per bab. Isi tiap bab identik dengan naskah asli; berkas ini hanya memisahkan per bab dan menautkannya.
 
+## Identitas Mahasiswa
+
+| Butir | Nilai |
+| --- | --- |
+| Nama | Adrian Sondang Irawan |
+| NRP | 3126640029 |
+| Program Studi | D4 Teknik Informatika |
+| Dosen Pengampu | Dr. Ferry Astika Saputra, S.T., M.Sc. |
+
+## Proyek Kelompok — Axon Sales
+
+| Butir | Tautan |
+| --- | --- |
+| Demo | [axon-dashboard.syikha.it.com](https://axon-dashboard.syikha.it.com/) |
+| Source Code Kelompok | [github.com/orgs/kel-2-wdevsecops/repositories](https://github.com/orgs/kel-2-wdevsecops/repositories) |
+
 ## Identitas Mata Kuliah
 
 | Butir | Nilai |
@@ -69,3 +85,18 @@ Catatan beban: Minggu 13 memadatkan tiga bab (11–13) dan Minggu 14 memadatkan 
 - Sumber materi: buku ajar "Buku Tutorial DevSecOps Praktis Berbasis Docker" (Bab 1–17). *Lengkapi identitas penulis, tahun, penerbit/repositori resmi.*
 - Identitas mata kuliah yang ditandai *asumsi* (SKS, semester, rumpun) perlu disesuaikan dengan Kurikulum prodi yang ditetapkan.
 - Dokumen RPS terpisah (`RPS_DevOps.docx`) memuat CPL/CPMK/Sub-CPMK, matriks OBE, rencana mingguan, sistem penilaian, dan rubrik.
+
+## Laporan Praktikum
+
+Laporan praktikum yang telah dikerjakan tersimpan di folder [`laporan/`](laporan/).
+
+| Bab | Topik Praktikum | Laporan |
+| --- | --- | --- |
+| 1 | Fondasi Teoretis dan Kerangka Kerja DevSecOps | [laporan/bab-01.md](laporan/bab-01.md) |
+| 2 | Konsep Container dan Instalasi Docker | [laporan/bab-02.md](laporan/bab-02.md) |
+| 3 | Docker Network, Volume, Bind Mount, tmpfs, dan Compose | [laporan/bab-03.md](laporan/bab-03.md) |
+| 4 | Web Service Container: Apache, Nginx, Reverse Proxy, dan TLS | [laporan/bab-04.md](laporan/bab-04.md) |
+| 5 | Database Service di Docker: PostgreSQL | [laporan/bab-05.md](laporan/bab-05.md) |
+| 6 | Centralized Logging dengan Fluent Bit dan PostgreSQL | [laporan/bab-06.md](laporan/bab-06.md) |
+| 7 | Monitoring Resource dengan Prometheus, cAdvisor, Node Exporter, dan Grafana | [laporan/bab-07.md](laporan/bab-07.md) |
+| PMB | Studi Kasus PMB: Centralized Logging pada Portal Penerimaan Mahasiswa Baru | [laporan/bab-pmb.md](laporan/bab-pmb.md) |
