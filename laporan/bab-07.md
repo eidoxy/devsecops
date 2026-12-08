@@ -11,8 +11,6 @@ Departemen Teknik Informatika dan Komputer
 Politeknik Elektronika Negeri Surabaya
 2026
 
-> **Catatan.** AI digunakan untuk meng-*enhance* teks pada percobaan praktikum serta membuat peta konsep beserta penjelasannya. Seluruh output AI sudah di-*cross check*. Gambar pada laporan ini adalah screenshot asli hasil pengerjaan praktikum di `docker-lab/bab-7`.
-
 ---
 
 ## Pendahuluan
@@ -543,3 +541,5 @@ Counter hanya bertambah dan dapat ter-*reset* saat proses restart, sehingga nila
 
 **5. (Latihan Mandiri) Apa manfaat recording rule, dan bagaimana penamaannya membantu?**
 Recording rule menghitung terlebih dahulu ekspresi yang sering dipakai dashboard sehingga query panel tidak mengulang agregasi mahal setiap refresh. Penamaan berpola `level:metric:operation` — mis. `instance:node_cpu_utilisation:ratio_rate5m` — menyatakan tingkat agregasi, besaran, dan jendela waktu, sehingga makna seri turunan tidak ambigu ketika dipakai lintas panel dan alert. Pada praktikum, lima panel dashboard dan beberapa alert seluruhnya memanfaatkan recording rule ini.
+
+> **Catatan.** AI digunakan untuk meng-*enhance* teks pada percobaan praktikum serta membuat peta konsep beserta penjelasannya. Seluruh output AI sudah di-*cross check*. Gambar pada laporan ini adalah screenshot asli hasil pengerjaan praktikum di `docker-lab/bab-7`.
